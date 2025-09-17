@@ -1,5 +1,14 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import TaskItem from "../components/TaskItem";   
+
+<FlatList
+  data={tasks}
+  keyExtractor={(item) => item.id}
+  renderItem={({ item }) => (
+    <TaskItem task={item} onDelete={handleDeleteTask} />
+  )}
+/>
 
 export default function App() {
   return (
